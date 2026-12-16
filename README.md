@@ -13,4 +13,11 @@ Lets knock out the next 10 days.
 ## Day 24: Setting Up an Application Load Balancer for an EC2 Instance
 ## Day 23: Data Migration Between S3 Buckets Using AWS CLI
 ## Day 22: Configuring Secure SSH Access to an EC2 Instance
+
+
+
 ## Day 21: Setting Up an EC2 Instance with an Elastic IP for Application Hosting
+
+My first thought it to create the Elastic IP first and then creat the EC2 instance and attach the IP to the instance. I think I can just create the Elastic IP during the EC2 instance wizard so I"ll take that approach.
+
+UPDATE: It was the former approach. I had to create the instance first and then the IP. Then I had to attach it.
