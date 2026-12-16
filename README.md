@@ -12,6 +12,9 @@ Lets knock out the next 10 days.
 ## Day 25: Setting Up an EC2 Instance and CloudWatch Alarm
 ## Day 24: Setting Up an Application Load Balancer for an EC2 Instance
 ## Day 23: Data Migration Between S3 Buckets Using AWS CLI
+
+
+
 ## Day 22: Configuring Secure SSH Access to an EC2 Instance
 
 Okay this was a process lol. I need to go back over this because I don't remember it from the RHCSA but it was good practice. 
