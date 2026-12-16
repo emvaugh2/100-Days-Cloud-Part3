@@ -11,9 +11,23 @@ Lets knock out the next 10 days.
 ## Day 26: Configuring an EC2 Instance as a Web Server with Nginx
 ## Day 25: Setting Up an EC2 Instance and CloudWatch Alarm
 ## Day 24: Setting Up an Application Load Balancer for an EC2 Instance
+
+
+
 ## Day 23: Data Migration Between S3 Buckets Using AWS CLI
 
+```
+aws s3api create-bucket --bucket devops-sync-69723865 --region us-east-1
+aws s3 ls      # Confirms your new bucket was created
 
+aws s3 cp s3://devops-s3-69723865/ \
+    s3://devops-sync-69723865/ \
+    --recursive --source-region us-east-1 --region us-east-1
+
+aws s3 ls s3://your-bucket-name      # Shows the content of the specified bucket
+```
+
+So I got all of these commands from the AWS website. I just had to piece it together but I avoided using AI for this lab. Good AWS reinforcer. 
 
 ## Day 22: Configuring Secure SSH Access to an EC2 Instance
 
